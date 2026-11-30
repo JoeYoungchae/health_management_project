@@ -4,10 +4,22 @@
 사람들의 건강 정보를 기록하고 관리할 수 있습니다.
 
 ## 주요 기능
-
+- 건강 정보 등록 및 중복 데이터 검사
+- 이름 또는 식별번호를 이용한 건강 정보 검색
+- 키와 몸무게 수정 시 BMI 및 비만도 상태 자동 재계산
+- 식별번호를 통한 건강 정보 삭제
+- 전체 등록 인원 조회
+- 평균 키, 평균 몸무게, 평균 BMI 통계 계산
+- CSV 파일을 통한 건강 정보 일괄 등록
+- JSON, CSV, TXT, Pickle 파일을 이용한 데이터 저장 및 불러오기
+- Tkinter 기반의 GUI와 콘솔 메뉴 방식 지원
 
 ## 기술 스택
-
+- Language: Python
+- GUI: Tkinter
+- 데이터 구조: HealthRecord, HealthManager, HealthLogic 클래스
+- 파일 저장: JSON, CSV, TXT, Pickle
+- 개발 도구: Visual Studio Code
 
 ## 저장소 구조
 
