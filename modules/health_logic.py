@@ -12,7 +12,8 @@
     - 통계 산출: 전체 인원수, 평균 키, 평균 몸무게, 평균 BMI 등의 유용한 통계 데이터 연산
 
 클래스:
-    - HealthLogic
+    - HealthLogic: HealthManager를 상속받아 건강정보를 등록, 조회, 검색, 수정, 삭제하고
+            BMI와 비만도 상태를 계산하며 전체 건강 통계를 산출하는 클래스
 '''
 
 import csv

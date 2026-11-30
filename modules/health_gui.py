@@ -1,3 +1,24 @@
+'''
+모듈명: health_gui.py
+작성일: 2026.11.30
+작성자: 조영채
+주 담당 영역: GUI 시각화 및 이벤트 연동
+
+
+세부 요구사항 내용: 
+    - 화면 레이아웃 구성: 입력 폼(Entry), 버튼, 파일 형식 선택 위젯 등을 갖춘 윈도우 인터페이스 제공
+    - 표 시각화 (Treeview): 등록된 건강 정보를 엑셀 표 격자 형태로 출력하고 스크롤바 연동
+    - 이벤트 바인딩: 표의 행 클릭 시 입력창에 데이터가 자동 입력(<<TreeviewSelect>>)되도록 연동
+    - 로직 호출 및 피드백: 사용자 액션을 모듈 2(로직)로 전달하고, 성공/실패 여부를 messagebox로 안내
+
+
+** AI 사용한 코드 **
+    - AI 종류: ChatGPT (GPT-6)
+    - AI 사용 목적: GUI를 구현하는 데 있어 익히지 못했거나 생소한 문법들을
+      이용한 기능을 사용해 완성도를 높이기 위함
+    - 사용한 사람: 조영채
+    - 사용 날짜: 2026.11.30
+'''
 
 from tkinter import *
 from health_logic import HealthLogic
@@ -30,27 +51,21 @@ def change_frame(frame):
 
     frame.pack(fill="both", expand=True)
 
-
 def go_main():
     change_frame(main_frame)
 
-
 def open_add():
     change_frame(add_frame)
-
 
 def open_list():
     change_frame(list_frame)
     refresh_list()
 
-
 def open_search():
     change_frame(search_frame)
 
-
 def open_edit():
     change_frame(edit_frame)
-
 
 def open_delete():
     change_frame(delete_frame)
