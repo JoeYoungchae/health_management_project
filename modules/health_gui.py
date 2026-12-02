@@ -306,10 +306,8 @@ Label(add_frame, text="몸무게(kg)").grid(row=5, column=0, padx=10, pady=5)
 weight_entry = Entry(add_frame)
 weight_entry.grid(row=5, column=1, padx=10, pady=5)
 
-Button(add_frame, text="저장하기",
-       command=save_record).grid(row=6, column=0, padx=10, pady=20)
-Button(add_frame, text="메인 화면으로 돌아가기",
-       command=go_main).grid(row=6, column=1, padx=10, pady=20)
+Button(add_frame, text="저장하기", command=save_record).grid(row=6, column=0, padx=10, pady=20)
+Button(add_frame, text="메인 화면으로 돌아가기", command=go_main).grid(row=6, column=1, padx=10, pady=20)
 
 
 # 전체 건강 정보 확인 화면
@@ -402,10 +400,8 @@ Label(edit_frame, text="몸무게(kg)").grid(row=7, column=0, padx=10, pady=5)
 edit_weight_entry = Entry(edit_frame)
 edit_weight_entry.grid(row=7, column=1, padx=10, pady=5)
 
-Button(edit_frame, text="수정 저장",
-       command=save_edit_record).grid(row=8, column=0, padx=10, pady=5)
-Button(edit_frame, text="메인 화면으로 돌아가기",
-       command=go_main).grid(row=8, column=1, padx=10, pady=5)
+Button(edit_frame, text="수정 저장", command=save_edit_record).grid(row=8, column=0, padx=10, pady=5)
+Button(edit_frame, text="메인 화면으로 돌아가기", command=go_main).grid(row=8, column=1, padx=10, pady=5)
 
 
 # 건강 정보 삭제 화면
@@ -415,10 +411,8 @@ Label(delete_frame, text="삭제할 ID").grid(row=1, column=0, padx=10, pady=10)
 delete_id_entry = Entry(delete_frame)
 delete_id_entry.grid(row=1, column=1, padx=10, pady=10)
 
-Button(delete_frame, text="삭제하기",
-       command=delete_data).grid(row=2, column=0, columnspan=2, pady=15)
-Button(delete_frame, text="메인 화면으로 돌아가기",
-       command=go_main).grid(row=3, column=0, columnspan=2, pady=10)
+Button(delete_frame, text="삭제하기", command=delete_data).grid(row=2, column=0, columnspan=2, pady=15)
+Button(delete_frame, text="메인 화면으로 돌아가기", command=go_main).grid(row=3, column=0, columnspan=2, pady=10)
 
 
 # 프로그램 실행
