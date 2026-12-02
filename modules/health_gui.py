@@ -255,9 +255,8 @@ def refresh_statistics():
 title = Label(main_frame, text="건강 정보 관리 프로그램", font=("맑은 고딕", 16))
 title.grid(row=0, column=0, columnspan=2, pady=20)
 
-add_record_button = Button(main_frame, text="건강 정보 추가하기",
-                           bg="white", fg="black",
-    width=30, height=5, command=open_add)
+add_record_button = Button(main_frame, text="건강 정보 추가하기", bg="white", fg="black",
+                              width=30, height=5, command=open_add)
 
 entire_record_button = Button(main_frame, text="전체 건강 정보 확인하기",
                               bg="white", fg="black", width=30, height=5, command=open_list)
