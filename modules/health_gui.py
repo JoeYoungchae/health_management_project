@@ -400,7 +400,8 @@ Label(edit_frame, text="몸무게(kg)").grid(row=7, column=0, padx=10, pady=5)
 edit_weight_entry = Entry(edit_frame)
 edit_weight_entry.grid(row=7, column=1, padx=10, pady=5)
 
-Button(edit_frame, text="수정 저장", command=save_edit_record).grid(row=8, column=0, padx=10, pady=5)
+Button(edit_frame, text="수정 저장",
+       command=save_edit_record).grid(row=8, column=0, padx=10, pady=5)
 Button(edit_frame, text="메인 화면으로 돌아가기", command=go_main).grid(row=8, column=1, padx=10, pady=5)
 
 

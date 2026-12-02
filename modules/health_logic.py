@@ -58,8 +58,7 @@ class HealthLogic(HealthManager):
         if height <= 0 or weight <= 0:
             return False
 
-        if self.check_duplicate(name, birth, gender):       # 중복된 정보면 False 반환
-            return False
+
 
         bmi = self.calculate_bmi(height, weight)
 
